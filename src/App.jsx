@@ -34,8 +34,8 @@ export default function App() {
   return (
     <>
       {/* ---- Cursor Follower ---- */}
-      <div ref={glowRef} className="cursor-glow" />
-      <div ref={dotRef} className="cursor-dot" />
+      <div ref={glowRef} className="cursor-glow hidden sm:block" />
+      <div ref={dotRef} className="cursor-dot hidden sm:block" />
 
       {/* ---- Ambient Background Blobs ---- */}
       <div className="fixed inset-0 -z-10 overflow-hidden">
@@ -63,7 +63,7 @@ export default function App() {
           className="text-[1.1rem] font-bold uppercase tracking-[4px] mb-12"
           style={{ color: '#16A085' }}
         >
-          Your Smart Doctor Booking Experience
+          Your Smart Healthcare Experience
         </p>
 
         {/* Scroll hint */}
@@ -100,10 +100,10 @@ export default function App() {
             Contact Us
           </p>
           <a
-            href="mailto:info@pulsevisit.com"
-            className="email-pill"
+            href="mailto:hello@pulsevisit.com"
+            className="email-pill mt-2"
           >
-            info@pulsevisit.com
+            hello@pulsevisit.com
           </a>
         </div>
       </section>

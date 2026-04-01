@@ -10,7 +10,7 @@
 }
 
 * {
-  margin: 0;
+  /* margin: 0; */
   padding: 0;
   box-sizing: border-box;
   font-family: 'Plus Jakarta Sans', sans-serif;
@@ -81,13 +81,27 @@ body {
 }
 
 @keyframes fadeInDown {
-  from { opacity: 0; transform: translateY(-30px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes logo-bounce {
-  0%, 100% { transform: translateY(0) scale(1); }
-  50% { transform: translateY(-15px) scale(1.02); }
+
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-15px) scale(1.02);
+  }
 }
 
 .logo-bounce {
@@ -101,12 +115,19 @@ body {
 
 .blob {
   position: absolute;
-  width: 600px;
-  height: 600px;
+  width: 300px;
+  height: 300px;
   background: radial-gradient(circle, rgba(22, 160, 133, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
   border-radius: 50%;
   filter: blur(50px);
   animation: float 20s infinite alternate;
+}
+
+@media (min-width: 640px) {
+  .blob {
+    width: 600px;
+    height: 600px;
+  }
 }
 
 .blob-blue {
@@ -129,8 +150,8 @@ body {
   backdrop-filter: blur(25px) saturate(180%);
   -webkit-backdrop-filter: blur(25px) saturate(180%);
   border: 1px solid var(--glass-border);
-  border-radius: 40px;
-  padding: 4rem 2.5rem;
+  border-radius: 30px;
+  padding: 3rem 1.5rem;
   max-width: 620px;
   width: 100%;
   box-shadow: 0 25px 50px rgba(10, 61, 98, 0.06);
@@ -159,12 +180,12 @@ body {
 .email-pill {
   display: inline-block;
   background: #ffffff;
-  padding: 1.2rem 2.8rem;
+  padding: 1rem 2rem;
   border-radius: 100px;
   text-decoration: none;
   color: var(--deep-blue);
   font-weight: 800;
-  font-size: 1.4rem;
+  font-size: 1.1rem;
   border: 1px solid #f1f5f9;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
   transition: all 0.3s ease;
@@ -190,7 +211,7 @@ body {
 
 /* ---- Footer ---- */
 footer {
-  padding: 50px;
+  padding: 30px 20px;
   text-align: center;
   color: #94a3b8;
   font-size: 0.9rem;
@@ -198,15 +219,19 @@ footer {
   border-top: 1px solid #f1f5f9;
 }
 
-/* ---- Responsive ---- */
-@media (max-width: 600px) {
+/* ---- Responsive (Mobile First) ---- */
+@media (min-width: 640px) {
+  footer {
+    padding: 50px;
+  }
+
   .glass-card {
-    padding: 3rem 1.5rem;
-    border-radius: 30px;
+    padding: 4rem 2.5rem;
+    border-radius: 40px;
   }
 
   .email-pill {
-    font-size: 1.1rem;
-    padding: 1rem 2rem;
+    font-size: 1.4rem;
+    padding: 1.2rem 2.8rem;
   }
 }
