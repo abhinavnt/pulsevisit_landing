@@ -36,19 +36,16 @@ export default function App() {
       <div ref={glowRef} className="cursor-glow hidden sm:block" />
       <div ref={dotRef} className="cursor-dot hidden sm:block" />
 
-      {/* ---- Ambient Background Blobs ---- */}
-      <div className="fixed inset-0 -z-10 overflow-hidden">
-        <div className="blob" />
-        <div className="blob blob-blue" />
-      </div>
+
 
       {/* ---- SECTION 1: HERO ---- */}
       <section className="min-h-screen flex flex-col justify-center items-center text-center px-5 py-10 relative">
         {/* Logo GIF */}
-        <div className="mb-10 logo-animate">
+        <div className="mb-10 logo-animate bg-white w-full">
           <img
             src="/pulsevisit.gif"
             alt="PulseVisit Logo"
+            className="mx-auto"
             style={{ 
               width: '420px', 
               height: 'auto',
