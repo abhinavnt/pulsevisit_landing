@@ -46,11 +46,11 @@ export default function App() {
             src="/pulsevisit.gif"
             alt="PulseVisit Logo"
             className="mx-auto"
-            style={{ 
-              width: '420px', 
+            style={{
+              width: '420px',
               height: 'auto',
-              mixBlendMode: 'multiply',
-              filter: 'contrast(1.1) brightness(1.1)'
+              filter: 'brightness(1.1) contrast(1.2)',
+              WebkitFilter: 'brightness(1.1) contrast(1.2)'
             }}
           />
         </div>
