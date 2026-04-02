@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import PulseVisitLogo from './components/PulseVisitLogo';
 
 export default function App() {
   const cardRef = useRef(null);
@@ -45,9 +44,18 @@ export default function App() {
 
       {/* ---- SECTION 1: HERO ---- */}
       <section className="min-h-screen flex flex-col justify-center items-center text-center px-5 py-10 relative">
-        {/* Logo */}
+        {/* Logo GIF */}
         <div className="mb-10 logo-animate">
-          <PulseVisitLogo />
+          <img
+            src="/pulsevisit.gif"
+            alt="PulseVisit Logo"
+            style={{ 
+              width: '420px', 
+              height: 'auto',
+              mixBlendMode: 'multiply',
+              filter: 'contrast(1.1) brightness(1.1)'
+            }}
+          />
         </div>
 
         {/* Headline */}
